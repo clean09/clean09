@@ -4,10 +4,12 @@
 
 Material: <effect>_NN.jpg   frames recorded from loopscope
           s/kNN.png         Saturn, rendered by PrimSieb
+          segue.json        two transitions planned by Segue for its demo songs
           mel.npy           loudness per pitch and moment of the Hörbild demo track
 New project? Write one function that returns a list of frames and add it to SCENES.
 """
 import glob
+import json
 import os
 import sys
 
@@ -153,6 +155,38 @@ def hoerbild():
     save("hoerbild", frames, 110, 45, still=12)
 
 
+def segue():
+    """Two songs, two transitions: highs, mids and bass hand over one after another, along the real volume curves."""
+    H, bw = 840, 8
+    with open(os.path.join(SRC, "segue.json")) as fh:
+        cols = json.load(fh)
+    strip = Image.new("1", (len(cols) * bw, H))          # 0 = ink, 1 = bone
+    d = ImageDraw.Draw(strip)
+    for i, rows in enumerate(cols):
+        x = i * bw
+        for b, y, h in ((2, 0, 230), (1, 230, 270), (0, 500, 340)):
+            old, ga, va, gb, vb = rows[b]
+            share = gb ** 2 / (ga ** 2 + gb ** 2) if ga ** 2 + gb ** 2 > 0.002 else float(ga < gb)
+            cut = round(h * (1 - share))
+            d.rectangle((x, y, x + bw - 1, y + h), fill=old)
+            if h - cut > 0:
+                d.rectangle((x, y + cut, x + bw - 1, y + h), fill=1 - old)
+            for room, top, v, tone in ((cut, y, va * min(1, ga), 1 - old), (h - cut, y + cut, vb * min(1, gb), old)):
+                if room > 4:
+                    q = max(2, room * 0.86 * v)
+                    d.rectangle((x, top + (room - q) / 2, x + bw - 4, top + (room + q) / 2), fill=tone)
+    tape = np.asarray(strip)
+    word = np.zeros((H, W), bool)
+    m = np.asarray(word_mask("Segue", None, W - 60, -0.03)) > 127
+    word[(H - m.shape[0]) // 2:][:m.shape[0], 30:30 + m.shape[1]] = m
+    frames = []
+    for i in range(0, len(cols), 5):
+        view = np.roll(tape, -i * bw, 1)[:, :W] ^ word      # the name is always the other song's tone
+        rgb = np.where(view[..., None], np.array(BONE), np.array(INK)).astype(np.uint8)
+        frames.append(Image.fromarray(rgb))
+    save("segue", frames, 100, lossless=True, still=6)
+
+
 def primsieb():
     """Saturn passes in front of the name; the letters show through the gaps in the rings."""
     H, drop = 900, 95
@@ -185,7 +219,7 @@ def invite():
     im.save(os.path.join(OUT, "invite.png"), optimize=True)
 
 
-SCENES = {f.__name__: f for f in (name, loopscope, video_sense, hoerbild, primsieb, invite)}
+SCENES = {f.__name__: f for f in (name, loopscope, video_sense, hoerbild, segue, primsieb, invite)}
 
 if __name__ == "__main__":
     SRC = sys.argv[1]

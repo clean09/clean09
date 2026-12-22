@@ -1,6 +1,6 @@
 <a href="https://github.com/clean09/loopscope"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/name.png"><img src="img/name.webp" width="100%" alt="clean09, with a running music visual inside every letter"></picture></a>
 
-I build tools that listen and watch, then turn what they notice into something you can see or read. The visuals, the mountains and Saturn below are real output of these projects, not mock-ups.
+I build tools that listen and watch, then turn what they notice into something you can see or read. The visuals, the mountains, Saturn and the mix below are real output of these projects, not mock-ups.
 
 <a href="https://clean09.github.io/loopscope/?source=demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/loopscope.png"><img src="img/loopscope.webp" width="100%" alt="loopscope: see what your computer hears"></picture></a>
 
@@ -17,6 +17,10 @@ I build tools that listen and watch, then turn what they notice into something y
 <a href="https://github.com/clean09/prim-ipa"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/primsieb.png"><img src="img/primsieb.webp" width="100%" alt="PrimSieb: Saturn in front of the name, a universe to fly through"></picture></a>
 
 **[PrimSieb](https://github.com/clean09/prim-ipa)** is a science playground: living stars, a flight through the solar system, a ray-traced black hole.
+
+<a href="https://clean09.github.io/segue-mixer/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/segue.png"><img src="img/segue.webp" width="100%" alt="Segue: two songs in black and white hand over to each other while the name changes sides"></picture></a>
+
+**[Segue](https://github.com/clean09/segue-mixer)** turns your own songs into one continuous mix. Black is one song, white the other: highs, mids and bass change over one by one. **[Mix something in the browser](https://clean09.github.io/segue-mixer/)**, nothing is uploaded. For Spotify there is [playlist-mixer-spotify](https://github.com/clean09/playlist-mixer-spotify).
 
 <a href="https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="img/invite.png" width="100%" alt="Your effect goes here: open tasks for newcomers"></a>
 
