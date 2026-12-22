@@ -1,4 +1,4 @@
-"""Builds the pictures of the profile page. Every scene uses real output of its project.
+"""Builds the pictures of the profile page, wherever possible from real output of the projects.
 
     python build.py <material folder> [scene ...]
 

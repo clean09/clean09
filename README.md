@@ -1,6 +1,6 @@
 <a href="https://github.com/clean09/loopscope"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/name.png"><img src="img/name.webp" width="100%" alt="clean09, with a running music visual inside every letter"></picture></a>
 
-I build tools that listen and watch, then turn what they notice into something you can see or read. Nothing on this page is a mock-up: every picture is real output of the project it shows.
+I build tools that listen and watch, then turn what they notice into something you can see or read. The visuals, the mountains and Saturn below are real output of these projects, not mock-ups.
 
 <a href="https://clean09.github.io/loopscope/?source=demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/loopscope.png"><img src="img/loopscope.webp" width="100%" alt="loopscope: see what your computer hears"></picture></a>
 
