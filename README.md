@@ -1,27 +1,25 @@
-<a href="https://clean09.github.io/loopscope/?source=demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="header.png"><img src="header.webp" width="100%" alt="clean09, with a different live music visual inside every letter"></picture></a>
+<a href="https://github.com/clean09/loopscope"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/name.png"><img src="img/name.webp" width="100%" alt="clean09, with a running music visual inside every letter"></picture></a>
 
-I build tools that listen and watch, then turn what they notice into something you can see or read. Every picture inside the letters is a real [loopscope](https://github.com/clean09/loopscope) effect.
+I build tools that listen and watch, then turn what they notice into something you can see or read. Nothing on this page is a mock-up: every picture is real output of the project it shows.
 
-### [loopscope](https://github.com/clean09/loopscope)
+<a href="https://clean09.github.io/loopscope/?source=demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/loopscope.png"><img src="img/loopscope.webp" width="100%" alt="loopscope: see what your computer hears"></picture></a>
 
-Visuals for whatever your computer is playing. Each effect is one small JavaScript file, so you can write your own in minutes. **[Try it in the browser](https://clean09.github.io/loopscope/?source=demo)**
+**[loopscope](https://github.com/clean09/loopscope)** turns whatever your computer is playing into live visuals. Each effect is one small JavaScript file. **[Play with it in the browser](https://clean09.github.io/loopscope/?source=demo)**
 
-### [video-sense](https://github.com/clean09/video-sense)
+<a href="https://github.com/clean09/video-sense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/video-sense.png"><img src="img/video-sense.webp" width="100%" alt="Black and white noise. The word video-sense appears only because its pixels flicker."></picture></a>
 
-Helps an AI understand a video as a whole: cuts, motion, rhythm and sound. It also finds words hidden in noise that no single frame shows.
+**[video-sense](https://github.com/clean09/video-sense)** helps an AI understand a video as a whole: cuts, motion, rhythm and sound. Take a screenshot of the noise above and the word is gone. It exists only in motion, and video-sense is built to find such things.
 
-<a href="https://github.com/clean09/video-sense"><img src="https://raw.githubusercontent.com/clean09/video-sense/main/docs/example-hidden-shape.png" width="560" alt="Left: a frame of pure noise. Right: the flicker map reveals the word HIDDEN"></a>
+<a href="https://github.com/clean09/hoerbild"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/hoerbild.png"><img src="img/hoerbild.webp" width="100%" alt="Hörbild: a song drawn as a mountain range"></picture></a>
 
-### [Hörbild](https://github.com/clean09/hoerbild)
+**[Hörbild](https://github.com/clean09/hoerbild)** analyses a song the way ears work and describes its sections, voice, harmony and mood in words. The mountains are its demo song: low notes on the left, high notes on the right.
 
-Analyses a song the way ears work, then describes its sections, voice, harmony and mood in words.
+<a href="https://github.com/clean09/prim-ipa"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/primsieb.png"><img src="img/primsieb.webp" width="100%" alt="PrimSieb: Saturn in front of the name, a universe to fly through"></picture></a>
 
-### [PrimSieb Mobile](https://github.com/clean09/prim-ipa)
+**[PrimSieb](https://github.com/clean09/prim-ipa)** is a science playground: living stars, a flight through the solar system, a ray-traced black hole.
 
-A science playground for the phone: living stars, a flight through the solar system, a ray-traced black hole.
+<a href="https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="img/invite.png" width="100%" alt="Your effect goes here: open tasks for newcomers"></a>
 
----
+Never opened a pull request? Pick [a small, clearly described task](https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and follow the [step-by-step guide](https://github.com/clean09/loopscope/blob/main/CONTRIBUTING.md). Questions are welcome.
 
-**Want to make your first pull request?** loopscope has [small, clearly described tasks](https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and a [step-by-step guide](https://github.com/clean09/loopscope/blob/main/CONTRIBUTING.md). Questions are welcome.
-
-<sub>Built with a lot of help from Claude Code. The header is made by <a href="make_header.py">make_header.py</a>.</sub>
+<sub>Built with a lot of help from Claude Code. The pictures come from <a href="build.py">build.py</a>.</sub>
