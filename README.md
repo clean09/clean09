@@ -28,6 +28,6 @@ I build tools that listen and watch, then turn what they notice into something y
 
 <a href="https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="cloth/invite.png" width="100%" alt="Your effect goes here: open tasks for newcomers"></a>
 
-Never opened a pull request? Pick [a small, clearly described task](https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and follow the [step-by-step guide](https://github.com/clean09/loopscope/blob/main/CONTRIBUTING.md). Questions are welcome.
+Never opened a pull request? Pick [a small, clearly described task](https://github.com/clean09/loopscope/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and follow the [step-by-step guide](https://github.com/clean09/loopscope/blob/main/CONTRIBUTING.md). There are more in [video-sense](https://github.com/clean09/video-sense/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) (Python), [playlist-mixer-spotify](https://github.com/clean09/playlist-mixer-spotify/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) (JavaScript) and [Hörbild](https://github.com/clean09/hoerbild/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) (Python and music). Questions are welcome.
 
 <sub>Built with a itti bit of help from Claude Code. The pictures come from <a href="build.py">build.py</a>, the flowers and thorns are drawn by my own code, the old lace in the header is from the Cleveland Museum of Art (CC0).</sub>
