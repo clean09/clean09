@@ -20,7 +20,7 @@ from scipy import ndimage
 
 W = 1280
 CLOTH, INK, VIOLET, PALE = (np.array(c, np.float32) for c in ((.862, .850, .870), (.07, .055, .11), (.228, .133, .66), (.70, .66, .86)))
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "img")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cloth")
 SRC = "."
 
 
@@ -312,7 +312,20 @@ def invite():
     save("invite", [c.pull(m, np.full((H, W), .55, np.float32), 0, t)], 0)
 
 
-SCENES = {f.__name__: f for f in (name, loopscope, video_sense, hoerbild, primsieb, segue, peppermoth, invite)}
+def avatar():
+    """The profile picture: one flower, half on light and half on dyed cloth. Must still read at 20 pixels."""
+    global W
+    keep, W = W, 1000
+    c = Cloth(W, 32)
+    c.alpha[:] = 1
+    y, x = np.mgrid[0:W, 0:W].astype(np.float32)
+    dark = ss(-60, 150, (x - 560) * .8 + (y - 520) * .5)
+    m = lay(W, ("stickerei_neu", 640, 590, 1330, -20, 0, 1))
+    c.pull(m, np.full((W, W), .9, np.float32), dark).convert("RGB").resize((640, 640), Image.LANCZOS).save(os.path.join(os.path.dirname(OUT), "profilbild.png"), optimize=True)     # GitHub takes 1 MB at most
+    W = keep
+
+
+SCENES = {f.__name__: f for f in (name, loopscope, video_sense, hoerbild, primsieb, segue, peppermoth, invite, avatar)}
 
 if __name__ == "__main__":
     SRC = sys.argv[1]
